@@ -1,5 +1,5 @@
 {
-  "success": true,
-  "lastPush": "2026-11-20T11:05:04.406",
-  "message": "OK"
+  "success": false,
+  "lastPush": "2026-11-30T12:43:42.897",
+  "message": "Exception caught during execution of add command"
 }
